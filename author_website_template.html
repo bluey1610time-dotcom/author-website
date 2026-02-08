@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qasim Ali's Bookshelf</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      margin: 0;
+      background: linear-gradient(#0b0f2b, #1a1f4a);
+      color: #333;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Wisteria decoration */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 180px;
+      background: radial-gradient(circle at 20% 20%, rgba(200,170,255,0.35), transparent 40%),
+                  radial-gradient(circle at 40% 10%, rgba(220,190,255,0.35), transparent 40%),
+                  radial-gradient(circle at 60% 20%, rgba(200,170,255,0.35), transparent 40%),
+                  radial-gradient(circle at 80% 15%, rgba(220,190,255,0.35), transparent 40%);
+      pointer-events: none;
+    }
+
+    header {
+      background: rgba(10, 10, 35, 0.9);
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    .banner {
+      text-align: center;
+      background: #11153b;
+      color: #f3e9ff;
+      padding: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #c9a7ff;
+    }
+
+    nav {
+      background: #1f245c;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e6dcff;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    .moon {
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fff 40%, #e6e6e6);
+      border-radius: 50%;
+      margin: 10px auto;
+      box-shadow: 0 0 25px rgba(255,255,255,0.8);
+    }
+
+    .signup {
+      text-align: center;
+      background: #f5f0ff;
+      border: 2px solid #d6c2ff;
+    }
+
+    input[type="email"] {
+      padding: 10px;
+      width: 60%;
+      max-width: 320px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #bbb;
+      font-family: inherit;
+    }
+
+    button {
+      padding: 10px 16px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #6b5cff;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0c0f2d;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Qasim Ali's Bookshelf</h1>
+    <p>Romantasy & Regency Stories</p>
+    <div class="moon"></div>
+  </header>
+
+  <div class="banner">✨ COMING SOON — THE FANTASTICAL SEASON OF LADY AURELINE ✨</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#book">My Book</a>
+    <a href="#signup">Join Readers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Welcome to my author website! A place for romantasy worlds, Regency elegance, moonlit gardens, and whispered magic beneath wisteria blooms.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Qasim Ali, an author who loves creating romantic fantasy stories inspired by Regency-era society, grand ballrooms, mystery, and emotional character journeys.</p>
+  </section>
+
+  <section id="book">
+    <h2>The Fantastical Season of Lady Aureline</h2>
+
+    <div style="text-align:center;">
+      <img src="bookcover.jpg" alt="The Fantastical Season of Lady Aureline Book Cover" style="max-width:280px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.3);" />
+    </div>
+
+    <p><em>Bridgerton meets enchanting fantasy in this book.</em></p>
+
+    <p>Regency England — the era of silk, balls, gowns, gossip, and the aristocracy of the ton — is where Lady Aureline Felixer lives. Unfortunately, she is chosen as the Diamond of the Season, a difficult title indeed. Every mama and the bachelor eyes of their sons are fixed upon her.</p>
+
+    <p>However, Aureline is no ordinary girl. She dreams — dreams that are not ordinary, but ones that tell the future. Aureline meets Lord Sebastian Blackville, the heart-throbbing face of London. When Aureline dreams of unique creatures making their way to London and kidnapping people, they begin investigating the visions together.</p>
+
+    <p>To protect their world, they must find a way to close the gate to another realm — a journey that may bring danger, magic, and a bond stronger than either expected.</p>
+  </section>
+
+  <section id="signup" class="signup">
+    <h2>Join the Readers List</h2>
+    <p>Get updates about my upcoming book and future stories.</p>
+    <input type="email" placeholder="Enter your email" />
+    <br />
+    <button>Join</button>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: bluey1610time@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Qasim Ali</p>
+  </footer>
+
+</body>
+</html>
